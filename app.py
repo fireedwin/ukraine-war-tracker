@@ -14,6 +14,7 @@
   - @st.cache_data 快取 CSV、每日 GeoJSON、國界檔
   - 圖層用 Stage 2 已簡化過的幾何；面積數字來自原始精度計算
   - 切換日期時保留地圖目前的縮放與位置（不會跳回預設），且不會在背景持續刷新
+"""
 from __future__ import annotations
 
 import json
